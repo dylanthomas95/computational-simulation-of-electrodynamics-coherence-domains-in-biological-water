@@ -1,0 +1,72 @@
+# Build directories
+build/
+build-*/
+out/
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.exe
+*.a
+*.lib
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files
+Data/
+*.dat
+*.txt
+!README.md
+!QUICKSTART.md
+!AGENTS.md
+!requirements.txt
+!vcpkg.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Output files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+!*.md
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+Desktop.ini

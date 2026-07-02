@@ -1,0 +1,11 @@
+{
+  "name": "qcd-simulation",
+  "version-string": "1.0.0",
+  "description": "Quantum Coherence Domains simulation for biological water",
+  "dependencies": [
+    "eigen3",
+    "boost",
+    "fftw3"
+  ],
+  "builtin-baseline": "2024-01-01"
+}
